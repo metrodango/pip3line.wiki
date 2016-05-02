@@ -55,7 +55,7 @@ They will load every Python files found and register them into the transformatio
 
 Additionally you can add your own files outside these directories, and make them "persistent" within Pip3line. See the transformation called "Python script 2.7/3" for this.
 
-*few notes on the Python interpreters states and the module reload feature*
+**few notes on the Python interpreters states and the module reload feature**
 
 Both plugins load and initialize one and only one python interpreter, so there are two loaded in memory if both plugins are loaded properly.
 
