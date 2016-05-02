@@ -1,6 +1,6 @@
-### Python 2.7 & 3 plugins
+## Python 2.7 & 3 plugins
 
-The short version (for the busy)
+### The short version (for the busy)
 
 Create a usual python file using your favourite text editor/IDE, with this skeleton:
 
